@@ -50,9 +50,8 @@ class Switch(app_manager.OSKenApp):
         # get the mac
         dst = eth_pkt.dst
         src = eth_pkt.src
-        # we can use the logger to print some useful information
-        self.logger.info('packet: %s %s %s %s', dpid, src, dst, in_port)
         
         # You need to code here to avoid the direct flooding
         # Have fun!
         # :)
+        

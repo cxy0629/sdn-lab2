@@ -29,10 +29,10 @@ class GeneratedTopo( Topo ):
 
 
         # ... and now hosts
-        h1 = self.addHost( 'SRI' )
-        h2 = self.addHost( 'UTAH' )
-        h3 = self.addHost( 'UCSB' )
-        h4 = self.addHost( 'UCLA' )
+        h1 = self.addHost( 'h1' )
+        h2 = self.addHost( 'h2' )
+        h3 = self.addHost( 'h3' )
+        h4 = self.addHost( 'h4' )
 
         # add edges between switch and corresponding host
         self.addLink( s1 , h1 )
@@ -42,10 +42,10 @@ class GeneratedTopo( Topo ):
 
 
         # add edges between switches
-        self.addLink( s1 , s2, bw=10, delay='50ms')
-        self.addLink( s1 , s3, bw=10, delay='34ms')
-        self.addLink( s1 , s4, bw=10, delay='13ms')
-
+        self.addLink( s1 , s2, bw=10)
+        self.addLink( s1 , s3, bw=10)
+        self.addLink( s1 , s4, bw=10)
+        self.addLink( s3 , s4, bw=10)
 
 
 topos = { 'generated': ( lambda: GeneratedTopo() ) }
